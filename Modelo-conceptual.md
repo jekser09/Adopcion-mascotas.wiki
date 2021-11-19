@@ -1,0 +1,1 @@
+![Modelo conceptual](https://user-images.githubusercontent.com/90292836/139741618-c8e75e20-4d11-49fc-9dd7-59813648d8fe.jpg)
