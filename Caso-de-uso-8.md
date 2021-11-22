@@ -4,7 +4,7 @@
 | -----| ---- |
 | Autor | Johand Castro - 28/09/2021 |
 | Nombre | Creación de perfiles (Empleado) |
-| Descripción | Este perfil será creado por un usuario "administrador", en la ventana correspondiente se rellenará la siguiente información del empleado nombre completo, email, Cedula (Id) y contraseña |
+| Descripción | Este perfil será creado por un usuario "administrador", en la ventana correspondiente se rellenará la siguiente información del empleado nombre completo, email, Cedula (Id) y contraseña; este usuario será capaz de visualizar la lista de mascotas, visualizar la lista de formularios y aprobarlos o desaprobarlos y también podrá visualizar la lista de solicitudes de adopción y podrá aprobarlas o desaprobarlas |
 | Datos entrada | Nombre, email, cedula (Id), contraseña |
 | Datos salida | N/A |
 | Actor | Administrador |
