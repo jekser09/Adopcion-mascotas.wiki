@@ -4,7 +4,7 @@
 | -----| ---- |
 | Autor | Johand Castro - 28/09/2021 |
 | Nombre | Almacenar información del usuario|
-| Descripción | Se deberá llenar los campos correspondientes al formulario para la creación de un usuario adoptante: cedula, nombre completo, dirección, email, contraseña, edad, foto, id mascota (este dato solo se agregara en el caso de que el usuario adopte una mascota) y persistir la información, todos los campos deben estar diligenciados obligatoriamente porque esta información es importante para efectuar una adopción|
+| Descripción | Se deberá llenar los campos correspondientes al formulario para la creación de un usuario adoptante: cedula, nombre completo, dirección, email, contraseña, edad, foto, id mascota (este dato solo se agregara en el caso de que el usuario adopte una mascota) y persistir la información, todos los campos deben estar diligenciados obligatoriamente porque esta información es importante para efectuar una adopción, cuando la información esté persistida esta misma le servirá para acceder a la aplicación como usuario "adoptante" y el cual tendrá la capacidad de visualizar la lista de mascotas, visualizar, rellenar y enviar el formulario para que se le habiliten las adopciones y generar solicitudes de adopción|
 | Datos entrada| No. Cedula, Nombre Completo, Dirección, Email, Contraseña, Foto |
 | Datos salida| N/A |
 | Actor | Usuario "Adoptante" |
