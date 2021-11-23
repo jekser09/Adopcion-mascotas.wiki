@@ -3,8 +3,8 @@
 | ----- | ---------- |
 | Autor | Johand Castro - 28/09/2021 |
 | Nombre | Formulario de adopción |
-| Descripción | Se deberá rellenar un formulario obligatorio que será aprobado o desaprobado por un usuario administrador o empleado con el fin de autorizar o no que un usuario adoptante pueda generar una solicitud de adopción, en esta pestaña también habrá un enlace para descargar un compromiso de adopción; la siguiente información será solicitada en el formulario: Foto del Documento de identidad cedula, documento que demuestre que la persona es dueña de la casa donde vive, fotos de el lugar donde viviría la mascota, documentos que demuestren que la persona posee el dinero para sustentar el cuidado de la mascota y el compromiso de adopción firmado|
-| Datos entrada| Foto del Documento de identidad (cedula), documento que demuestre que la persona es dueña de la casa donde vive, fotos de el lugar donde viviría la mascota, documentos que demuestren que la persona posee el dinero para sustentar el cuidado de la mascota, compromiso de adopción firmado |
+| Descripción | Se deberá rellenar un formulario obligatorio que será aprobado o desaprobado por un usuario administrador o empleado con el fin de autorizar o no que un usuario adoptante pueda generar una solicitud de adopción; la siguiente información será solicitada en el formulario: Id, foto de el lugar donde viviría la mascota, ingresos mensuales, si vive con otras mascotas y en caso de que si con cuantas vive y aceptar el compromiso |
+| Datos entrada| Id, foto de el lugar donde vivirá la mascota, Ingresos mensuales, Aceptar compromiso, cantidad mascotas |
 | Datos salida| N/A |
 | Actor | Usuario adoptante |
 | Requerimiento  base  | 5 |
