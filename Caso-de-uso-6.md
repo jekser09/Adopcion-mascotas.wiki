@@ -5,7 +5,7 @@
 | Autor | Johand Castro - 28/09/2021 |
 | Nombre | Manejo de información de las mascotas (eliminar) |
 | Descripción | El programa es capaz de buscar la información y eliminarla.|
-| Datos entrada | id, nombre |
+| Datos entrada | id |
 | Datos salida | N/A |
 | Actor | Administrador|
 | Requerimiento  base  | Requerimiento 4 |
