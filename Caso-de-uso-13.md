@@ -3,7 +3,7 @@
 | ----- | ---------- |
 | Autor | Johand Castro - 28/09/2021 |
 | Nombre | Aprobación de adopción |
-| Descripción | Un usuario "Empleado" o "Administrador" Podrá visualizar la lista de solicitudes de adopción y tendrá la capacidad aprobarla o desaprobarla, cuando revise la solicitud de adopción podrá visualizar la información del usuario que realizo la solicitud y la información de la mascota solicitada |
+| Descripción | Un usuario "Empleado" o "Administrador" Podrá visualizar la lista de solicitudes de adopción y tendrá la capacidad aprobar la solicitud que desee. |
 | Datos entrada| N/A |
 | Datos salida| N/A |
 | Actor | Usuario "Adoptante" |
