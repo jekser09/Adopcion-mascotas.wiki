@@ -4,8 +4,8 @@
 | -----| ---- |
 | Autor | Johand Castro - 28/09/2021 |
 | Nombre | Almacenar información de las mascotas|
-| Descripción | Se deberá llenar los campos correspondientes al formulario para almacenar la información de las mascotas: Nombre, id generado automáticamente, tipo de animal, raza, vacunas, enfermedades, edad, fecha de ingreso y fecha en la que es adoptada (Este campo solo será rellenado cuando se produzca la adopción), persistir la información; todos los campos deben estar diligenciados obligatoriamente porque esta información es importante para efectuar una adopción|
-| Datos entrada| Nombre, Tipo de animal, Raza, Vacunas, Enfermedades, Edad|
+| Descripción | Se deberá llenar los campos correspondientes al formulario para almacenar la información de las mascotas: Nombre, id, tipo de animal,  edad y fecha en la que es adoptada (Este campo solo será rellenado cuando se produzca la adopción), persistir la información; todos los campos deben estar diligenciados obligatoriamente porque esta información es importante para efectuar una adopción|
+| Datos entrada| Nombre, Tipo de animal, Edad, foto|
 | Datos salida| N/A |
 | Actor | Administrador|
 | Requerimiento  base  | 3 |
