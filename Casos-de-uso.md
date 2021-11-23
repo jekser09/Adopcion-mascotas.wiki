@@ -12,7 +12,7 @@
 | [CU.10](Caso-de-uso-10) | Aprobación del Formulario | Alta | 100% |
 | [CU.11](Caso-de-uso-11) | Desaprobación del Formulario | baja | 0% |
 | [CU.12](Caso-de-uso-12) | Solicitud de adopción | Alta | 100% |
-| [CU.13](Caso-de-uso-13) | Aprobación de adopción | Alta | 85% |
+| [CU.13](Caso-de-uso-13) | Aprobación de adopción | Alta | 100% |
 | [CU.14](Caso-de-uso-14) | Desaprobación de adopción | baja | 0% |
 
 ## Diagrama casos de uso:
