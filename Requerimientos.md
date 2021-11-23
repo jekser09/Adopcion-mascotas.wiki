@@ -1,6 +1,6 @@
 REQUERIMIENTOS:
 
-Firma cliente y desarrollador: [Requerimientos-Oficiales.pdf](https://github.com/jekser09/Aplicacion-para-adopcion-de-mascotas/files/7437547/Requerimientos-Oficiales.pdf)
+Firma cliente y desarrollador: [Requerimientos.Oficiales.pdf](https://github.com/jekser09/Adopcion-mascotas/files/7591278/Requerimientos.Oficiales.pdf)
 
 | No.| Descripción | check |
 |---|-------------|--------|
