@@ -4,7 +4,7 @@
 | [CU.2](Caso-de-uso-2) | Almacenar información de las mascotas | Alta | 100% |
 | [CU.3](Caso-de-uso-3) | Generar Id de las mascotas | Baja | 0% |
 | [CU.4](Caso-de-uso-4) | Manejo de información de las mascotas (visualizar) | Alta | 100% |
-| [CU.5](Caso-de-uso-5) | Manejo de información de las mascotas (Editar) | Baja | 70% |
+| [CU.5](Caso-de-uso-5) | Manejo de información de las mascotas (Editar) | Baja | 55% |
 | [CU.6](Caso-de-uso-6) | Manejo de información de las mascotas (Eliminar) | Baja | 0% |
 | [CU.7](Caso-de-uso-7) | Creación de perfiles (Administrador) | Alta | 100% |
 | [CU.8](Caso-de-uso-8) | Creación de perfiles (Empleado) | Baja | 0% |
