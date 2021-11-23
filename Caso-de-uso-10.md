@@ -3,7 +3,7 @@
 | ----- | ---------- |
 | Autor | Johand Castro - 28/09/2021 |
 | Nombre | Aprobación de formulario |
-| Descripción | Cuando un usuario se autentica como "empleado" o "administrador" podrá visualizar una pestaña llamada "Formularios", allí habrá una lista de los formularios enviados por los usuarios "adoptante" y podrá aprobar o desaprobar el formulario que desee. |
+| Descripción | Cuando un usuario se autentica como "empleado" o "administrador" podrá visualizar una pestaña llamada "Formularios", allí habrá una lista de los formularios enviados por los usuarios "adoptante" y podrá aprobar el formulario que desee. |
 | Datos entrada| N/A|
 | Datos salida| N/A |
 | Actor | Usuario Empleado |
