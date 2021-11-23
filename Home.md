@@ -5,12 +5,12 @@ OBJETO: Se van a ingresar diferentes mascotas, cada mascota debe tener sus datos
 REQUISITOS:
 | No.| Descripción | Check |
 |-------------------------|--------------------------------|--------------------------------|
-| 1 | La aplicación podrá cargar los datos de la mascota (nombre de la mascota, edad de la mascota, raza de la mascota, foto  de la mascota). |Pendiente|                   
-| 2 | Registro de las personas que se llevan a la mascota, con los datos de  (nombre, edad, dirección de residencia, etc..). |Pendiente|
-| 3 | Listado total de mascotas indicando al momento si han sido adoptadas. |Pendiente|
-| 4 | Que se edite  la lista de las mascotas. |Pendiente|
-| 5 | Buscar  en la lista por el nombre. |Pendiente|
-| 6 | Borrar cualquier dato de la mascota o el dueño que adopta la mascota. |Pendiente|
-| 7 | Tener un formulario de preguntas para evaluar si la persona que va a adoptar es apta para la adopción. |Pendiente|
+| 1 | La aplicación podrá cargar los datos de la mascota (nombre de la mascota, edad de la mascota, raza de la mascota, foto  de la mascota). |80%|                   
+| 2 | Registro de las personas que se llevan a la mascota, con los datos de  (nombre, edad, etc..). |100%|
+| 3 | Listado total de mascotas indicando al momento si han sido adoptadas. |100%|
+| 4 | Que se edite  la lista de las mascotas. |70%|
+| 5 | Buscar  en la lista por el nombre. |0%|
+| 6 | Borrar cualquier dato de la mascota o el dueño que adopta la mascota. |0%|
+| 7 | Tener un formulario de preguntas para evaluar si la persona que va a adoptar es apta para la adopción. |100%|
 
 CLIENTE:  David Steven Rojas Santana
