@@ -15,3 +15,14 @@ Usuario empleado:
 * Email
 * Nombre cargo
 * Contraseña
+Mascota:
+* nombre
+* edad
+* adoptado
+* id
+* foto
+formularios:
+* id adoptante
+* nombre adoptante
+* ingresos mes
+* email
