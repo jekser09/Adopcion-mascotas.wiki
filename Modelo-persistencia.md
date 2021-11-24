@@ -1,6 +1,6 @@
 El programa requiere del uso de archivos binarios para su funcionamiento y almacenamiento de información, la información que será guardada es referente a los datos de los usuarios, mascotas, formularios y adopciones.
 
-Usuario administrador:
+#Usuario administrador:
 * id
 * nombre
 * tipo usuario
@@ -8,20 +8,22 @@ Usuario administrador:
 * nombre cargo
 * contraseña
 
-Usuario empleado:
+#Usuario empleado:
 * Id
 * Nombre
 * Tipo usuario
 * Email
 * Nombre cargo
 * Contraseña
-Mascota:
+
+#Mascota:
 * nombre
 * edad
 * adoptado
 * id
 * foto
-formularios:
+
+#formularios:
 * id adoptante
 * nombre adoptante
 * ingresos mes
