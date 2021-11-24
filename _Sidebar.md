@@ -14,4 +14,4 @@
 * URL Ajustes Pruebas
 #### Implementación
 * URL Producción
-* [Acta de Entrega]([Acta de Entrega.pdf](https://github.com/jekser09/Adopcion-mascotas/files/7592203/Acta.de.Entrega.pdf))
+* [Acta de Entrega.pdf](https://github.com/jekser09/Adopcion-mascotas/files/7592203/Acta.de.Entrega.pdf)
