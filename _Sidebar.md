@@ -10,7 +10,7 @@
 * Mapa de navegación
 #### Construcción
 * URL Entrega
-* Resulta de ejecución de pruebas
+* [Resultado de ejecución de pruebas](Resultado-de-ejecución-de-pruebas)
 * URL Ajustes Pruebas
 #### Implementación
 * URL Producción
