@@ -7,8 +7,7 @@
 * [Diagrama de clases](Diagrama-de-clases)
 * [Plan de pruebas](Plan-de-pruebas)
 * [Modelo persistencia](Modelo-persistencia)
-* [Mapa de navegación](![Mapa de navegacion](https://user-images.githubusercontent.com/90292836/143156096-4ea1397a-62e7-4a30-b610-5fab9bb29f22.jpg)
-)
+* [Mapa de navegación](Mapa-de-navegación)
 #### Construcción
 * [URL Entrega](https://github.com/jekser09/Adopcion-mascotas.git)
 * [Resultado de ejecución de pruebas](Resultado-de-ejecución-de-pruebas)
