@@ -25,4 +25,8 @@ El programa requiere del uso de archivos binarios para su funcionamiento y almac
 * aprobación del formulario
 
 ##solicitudes:
-*
+* id adoptante
+* nombre persona que adopta
+* id mascota
+* nombre mascota
+* aprobación de la solicitud
