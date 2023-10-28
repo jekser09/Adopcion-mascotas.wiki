@@ -16,7 +16,7 @@
 ## Flujo
 
 | Actor | Sistema |
-| ---*- | ------- |
+| ---- | ------- |
 | 1. Digita los datos |  |
 | 2. Hacer clic sobre botón "Registrar"| 3. Validar que los datos no estén vacíos|
 ||4. Persistir la información, y devolver mensaje de éxito |
